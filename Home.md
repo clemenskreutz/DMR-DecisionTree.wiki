@@ -13,7 +13,7 @@ The following algorithms were investigated
 7. BSmooth [4]
 8. MethylSig [6]
 
-The performances of these algorithms has been investigated in [1] in the context of BSSEQ data from plants. 
+The performances of these algorithms has been investigated in [1] in the context of BSSEQ data from plants. A decision tree has been derived predicting the optimally perfoming algorithm based on the F1-score. This repository provides code for applying this decision tree to new data.
 
 ## Requirements
 The code requires Matlab. The data has to be provided in a standardized format as described here.
